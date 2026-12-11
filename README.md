@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Rizky Akbar! 👋
 
-<!--
-**virtuous-rizzy/virtuous-rizzy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student at Universitas Lambung Mangkurat
 
-Here are some ideas to get you started:
+💻 Currently learning:
+- Java Programming
+- Web Development
+- Full-Stack Development
+- Software Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+- **Languages:** Java, PHP, JavaScript
+- **Frontend:** HTML, CSS, Bootstrap
+- **Backend:** CodeIgniter 4
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code, NetBeans
+
+### 🚀 Currently Working On
+- Developing web-based applications.
+- Improving my programming skills.
+- Exploring Full-Stack Development.
+
+### 📫 Connect With Me
+- LinkedIn : https://www.linkedin.com/in/muhammad-rizky-akbar-099a82329
+
+---
+⭐ *Keep Learning, Keep Building!*
